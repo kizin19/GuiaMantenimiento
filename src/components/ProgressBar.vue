@@ -1,5 +1,5 @@
 <script setup>
-import { useProgresoStore } from '../stores/Progreso'
+import { useProgresoStore } from '../stores/progreso'
 const progreso = useProgresoStore()
 </script>
 
