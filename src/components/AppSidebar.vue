@@ -1,6 +1,6 @@
 <script setup>
 import { secciones } from '../data/guia'
-import { useProgresoStore } from '../stores/progreso'
+import { useProgresoStore } from '../stores/Progreso'
 const progreso = useProgresoStore()
 </script>
 
