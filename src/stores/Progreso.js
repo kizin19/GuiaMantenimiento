@@ -1,6 +1,6 @@
 import { defineStore } from 'pinia'
 
-export const useProgresoStore = defineStore('progreso', {
+export const useProgresoStore = defineStore('Progreso', {
   state: () => ({
     vistas: JSON.parse(localStorage.getItem('vistas') || '[]'),
   }),
